@@ -1,0 +1,15 @@
+{
+  "scripts": {
+    "dev": "cd messi-tribute && npm run dev",
+    "build": "cd messi-tribute && npm run build",
+    "preview": "cd messi-tribute && npm run preview"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.2",
+    "postcss": "^8.5.16",
+    "tailwindcss": "^4.3.2"
+  },
+  "dependencies": {
+    "framer-motion": "^12.42.2"
+  }
+}

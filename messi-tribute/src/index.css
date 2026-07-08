@@ -1,0 +1,127 @@
+/* Google Fonts - Updated for new design system */
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design System Colors */
+:root {
+  --navy: #0B1220;           /* Stadium navy - background */
+  --sky-blue: #6CB4EE;       /* Argentina sky blue - primary accent */
+  --gold: #F0B429;           /* Floodlight gold - highlights */
+  --slate: #64748B;          /* Muted slate - secondary */
+  --off-white: #F1F5F9;      /* Off-white - text */
+  --line-color: #4A90E2;     /* Momentum line color (blue) */
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--navy);
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--navy);
+  color: var(--off-white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Archivo Black", sans-serif;
+  color: var(--off-white);
+}
+
+/* Scoreboard-style text */
+.scoreboard-text {
+  font-family: "JetBrains Mono", monospace;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+/* Momentum line signature element */
+.momentum-pattern {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100"><polyline points="0,60 100,55 200,50 300,45 400,50 500,40 600,35 700,40 800,30 900,35 1000,25" stroke="rgba(76, 144, 238, 0.05)" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"/></svg>');
+  background-size: 1000px 100px;
+  background-repeat: repeat-x;
+  background-position: 0 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--navy);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--sky-blue);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
+
+/* Smooth animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Responsive typography */
+@media (max-width: 640px) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  h3 {
+    font-size: 1.25rem;
+  }
+}
